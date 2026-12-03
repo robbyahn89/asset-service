@@ -1,0 +1,10 @@
+---
+description: Asset Service team standards for every change
+alwaysApply: true
+---
+
+- Return all API errors with `sendError` from `src/utils/errors.ts`. Never use `res.send` or `res.json` for errors.
+- Every new or changed function needs a Vitest test in `tests/`.
+- Do not use the `any` type. Define an interface instead.
+- Name files in kebab-case and functions in camelCase.
+- Read `TODO.md` for the current ticket before starting work.
